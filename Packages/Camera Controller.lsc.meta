@@ -1,0 +1,32 @@
+- !<AssetImportMetadata/17de733c-fcfa-4d32-87c0-110fe49ca10c>
+  ImportedAssetIds:
+    95222682-b8dd-49ea-9ea9-6fc98cb9f960: !<reference> 80fce65e-25f3-4f59-89c2-e7bd75abb016
+    77f35751-22d6-4715-bb3e-67fccc17d572: !<reference> aad36b10-2450-4e5e-9e48-f38809b0a901
+    a80faeb4-777c-4c51-bc40-b13cbe1d8ac4: !<reference> 440faa16-55ef-4cdd-8b49-ed132c865bd5
+    d80039e0-3aca-4ffd-9b01-10d838b11493: !<reference> 69ff0faf-2b28-4018-a116-f691ade27557
+    d4744508-a878-4b08-81ad-786571e793ce: !<reference> c9c8117b-d71f-4e2c-8e8c-8b2b2e15654a
+    242fd6db-4346-4184-bd97-1b94168543ce: !<reference> 9e8d0c10-a3a4-4ce9-bd9e-b2e7f3628263
+    cfc08f37-db75-45f9-8b4f-2acb877916b0: !<reference> 8eb7bdf1-0a18-4a04-ac16-f1bc88dde61f
+    38c4572b-25c1-4e12-98b9-5fa3aea6bb07: !<reference> 95e9833e-2f14-4c2c-9def-a91d65e7ef21
+    11bbbc3a-9aeb-4e11-a156-34928fb0df33: !<reference> 209bfd86-4fa1-4a6f-a74a-e9123b6c2363
+    bc102ac7-e186-47b3-a099-07915ddfa565: !<reference> 417fd16a-26b6-49f0-87e6-24c426de8f0a
+    f3613285-211f-45b4-b530-64e478124fa7: !<reference> 3fc1c1e6-9320-4c71-91bf-dc0b997bbb30
+    bc906bcf-099c-43c3-9b97-e1435003c610: !<reference> 296722ae-a5dc-443c-b2fa-cd4159a57589
+    64e79884-0189-45ad-b81e-99fcf059b919: !<reference> 599fdf60-ff64-4131-8de6-907dc2249257
+    e8e0e42b-8aac-4162-82cd-b4db1bf8b285: !<reference> 721f610b-1f4a-48f3-acef-2d249b1f508d
+    1480d1ac-5890-438d-801d-5ff526edf005: !<reference> d8c9c47a-cdd9-4535-a19e-f010ace8b7d7
+    0aa5f2b3-310a-4c51-8071-e97bdce756a4: !<reference> 83a6018e-b56e-412f-8952-99e2b70f28e1
+    d9cda506-6b72-4614-90b3-a92f1e479060: !<reference> 83028a01-9e1e-4aeb-a753-784e0f712936
+  ImporterName: NativePackageImporter
+  PrimaryAsset: !<reference> 22d34f20-399c-459e-b289-71aba4cb2dfe
+  PackageType: PackedNativePackageRoot
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

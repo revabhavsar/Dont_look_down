@@ -1,0 +1,44 @@
+- !<AssetImportMetadata/802f75fa-546d-4765-ae6d-5c8cbdef1595>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 0a025922-9066-4903-bed3-c515da4e024d
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 0a025922-9066-4903-bed3-c515da4e024d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 587640a5-658a-41c2-949d-19b4b2bde5c4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/587640a5-658a-41c2-949d-19b4b2bde5c4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 2c3017f9-ba28-4f88-a756-a5081391cd91
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    gameManager: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - gameManager: !<MappingBased.AssignableType> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType gameManager

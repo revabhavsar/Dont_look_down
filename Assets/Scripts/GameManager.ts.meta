@@ -1,0 +1,65 @@
+- !<AssetImportMetadata/fa0fc1e1-24d5-4bcf-9977-77f4a0ceda0e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> f794cf24-b02e-40b5-9501-066b343610cf
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> f794cf24-b02e-40b5-9501-066b343610cf
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> d8e9ae98-60a0-4627-8c9b-e10efca30b8a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/d8e9ae98-60a0-4627-8c9b-e10efca30b8a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: efd3fa63-0cf6-4ad6-9502-6a48de2843d6
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraController: false
+    character: false
+    endScreen: false
+    gameScreen: false
+    leaderboard: false
+    spawnPoint: false
+    startScreen: false
+    timerText: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - character: !<MappingBased.AssignableType> 00000000-0000-0000-0000-000000000000
+      cameraController: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      spawnPoint: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      startScreen: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      gameScreen: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      endScreen: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      timerText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      leaderboard: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType character
+    - // @input AssignableType_1 cameraController
+    - // @input SceneObject spawnPoint
+    - // @input SceneObject startScreen
+    - // @input SceneObject gameScreen
+    - // @input SceneObject endScreen
+    - // @input Component.Text timerText
+    - // @input AssignableType_2 leaderboard

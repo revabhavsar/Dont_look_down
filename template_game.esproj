@@ -1,0 +1,43 @@
+studioVersion:
+  major: 5
+  minor: 17
+  patch: 2
+  build: 26011319
+  type: Public
+coreVersion: 340
+clientVersion: 13.70
+updateCheckpoint: 83
+sceneId: 0a1ccb1a-fe88-4fbb-9883-e3af3c75fd99
+metaInfo:
+  hints:
+    []
+  tags:
+    []
+  lensName: "Don't Look Down"
+  lensDescriptors:
+    []
+  lensApplicability:
+    - Front
+    - Back
+  lensClientCompatibilities:
+    - Mobile
+  platformBundlesEnabled: false
+  iconHash: 28dd349023a89a47d11f5ed5fffb82f1
+  videoPreviewHash: ""
+  fromTemplateName: Platformer Game
+  fromTemplateUrl: Lens Studio 5.17.2.26011319
+  activationCamera: Front
+  sourceMapEnabled: false
+  usingMinClientVersions: false
+  androidMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  iOSMinClientVersion:
+    major: 0
+    minor: 0
+    patch: 0
+    build: 0
+  documentId: 1655fb88-541b-45e5-8845-9648da0b9441
+  originalDocumentId: 1655fb88-541b-45e5-8845-9648da0b9441

@@ -1,0 +1,103 @@
+- !<AssetImportMetadata/3c18d55a-15d0-415b-9be5-e3610fbc2241>
+  ImportedAssetIds:
+    9323cd38-0a5e-4f30-bcea-5f80596a4cb6: !<reference> d9e7a9f7-b0d5-474b-a844-4b4d74e4c72d
+    df405e1c-4f2c-4b30-b9a9-53a929bafe31: !<reference> 5409c983-e454-4ac2-bc6d-eaea7150d091
+    98a957e9-4a46-4a8e-8f28-a9da08ae96b1: !<reference> 253c9bd5-7f91-4afb-8f47-689c0bb0da84
+    b5dfa399-49f6-4664-a013-2d78bb41ae33: !<reference> f7b9ad30-8168-4597-8023-4d143f86267f
+    68326a96-afa3-45b2-af50-c7e8c2b89fb9: !<reference> b5c89142-b801-43c9-ab89-08b318817ffc
+    2253a135-9a32-4865-a0a8-a71cbbb062cc: !<reference> 6138ffcd-b9d2-4632-835b-26397a786660
+    0483a4ff-fbd6-4a2e-9364-bcdfc6f4409e: !<reference> c1bf0ede-e8a8-4063-b740-26d53a78c394
+    1610510c-a073-4f82-885d-6969b7a021b6: !<reference> a6cb2540-84f8-4619-b5c5-9572c98b2220
+    e96529e6-8a9f-4520-a90c-74d6a8a53403: !<reference> 49e578bb-dbcd-45e5-aca4-690a91bf307e
+    4cf48f65-8e00-4a53-b9f5-c821a083d017: !<reference> cec29b46-eccd-4820-80de-a824d57ab42d
+    dcf8b52f-ebd2-43c8-aa84-e25d9c499cac: !<reference> 33e39255-7a23-449b-bfbe-a1d0a5126e95
+    f450db08-706f-4235-8a1b-a4bdb1bf39f3: !<reference> 6b1d5a66-fca0-4056-b92b-c40b45fa9c32
+    62205120-3819-45ee-b741-4a2cacf7134f: !<reference> f3f244e9-4a9a-415b-ad10-58d75a32cd35
+    d55a9523-ee2d-43d7-af03-9fcd1ae8770f: !<reference> 0815515b-0c11-4c43-ad46-969a0314fccb
+    b02bb19f-d53d-4cba-b430-5aa2aaf50b92: !<reference> c1f085d2-d9a1-47d3-99af-b4d87a81306e
+    914a4005-d054-4ca6-8f76-60eb00c64e26: !<reference> a5087901-f9b2-4241-aa3d-28bbdd1a2803
+    47c0596f-fff0-4b82-992f-b0e58653121e: !<reference> 357a0c44-d1f0-46be-9cb2-e6cbb88c3a98
+    c50b15e2-e251-4e34-a786-26fc9442b794: !<reference> 45ab95c4-fad7-4813-9e4a-d0beab8050f0
+    04df7a89-0107-4d8b-9033-8358fda7648c: !<reference> 52e8341e-ce32-4f7f-bb0b-c224b30b7800
+    608539cc-0b35-45fb-968f-3298cf0d64cb: !<reference> 0732e011-8251-478e-8f6e-12c9e8226b41
+    eedba944-89c6-4ff2-8bf0-7545081d5ab1: !<reference> e34b09f6-9e14-4066-852f-458df62456b4
+    3bb50345-30ec-483f-8c8a-7b592e6d7f23: !<reference> 0cf20f68-c62e-49df-921f-b26673408cbf
+    89cb097a-43ef-494a-8537-fd4e62ef2608: !<reference> ee7a6eb7-f3e4-4826-adc0-8fca363ab0bb
+    3f11e594-99b0-43a3-a3e9-f0d56f44c62f: !<reference> e1a3ab3a-ae94-416e-847d-6dde292f00a4
+    b2a73aec-bd28-4a8b-ba12-7cc8261e6700: !<reference> 536d1000-d240-4b93-9ffd-83d3906964b8
+    f16f43b7-93cd-4c25-bb00-b1677978980f: !<reference> 19ce7123-7e9e-49fa-8587-8e4fab22e1a4
+    cc3c7dbb-c7a9-4460-a173-9ad15734476c: !<reference> acb751d9-e5dc-44cb-855f-9870398cf6a7
+    3fc3c966-e00d-4244-8922-d93a71766204: !<reference> c9140954-d36c-403e-860d-3ae0e244c103
+    247182b9-b067-4952-88fa-df161f752211: !<reference> 706e12c5-ad8d-421b-bc51-84ba9266ab6c
+    f6174915-7078-4ed6-8cd4-80ae7da78c39: !<reference> 1fd0c601-2603-4dca-81a2-35e748de5082
+    becf9fb0-d58c-42db-952c-f7f78d77e06c: !<reference> 053d581c-ecad-43d4-bd88-38332d957c71
+    e13524b6-e00e-4525-a4f3-58ca6d275214: !<reference> 67ecf229-6d28-47e4-8183-3ee757003a30
+    77d8a355-4899-4ad3-9fb4-993b4884eeb3: !<reference> 37d7a069-787f-4c9a-a704-41c11f097222
+    a2ff2b1f-bcf4-49da-be50-59892e3f9d8f: !<reference> 8e6992fb-d21b-4ca3-a3c0-76fe78c0cc41
+    bf84ef20-71c3-45f8-b2dc-82962f0a8479: !<reference> 677f687c-c86f-4e2e-a780-0db384609cb6
+    4e55fc7f-d793-4991-8b1d-ca5fa7fa101c: !<reference> 4ca4836d-9239-4e90-aaea-81fdefb8e89c
+    bb3e93c8-78e4-4dad-88c2-0c82ee72812b: !<reference> dc31ac64-c145-4c57-ad26-a3f3a1d6c4bf
+    03a76459-130c-4efb-9cbb-79d7f152cae1: !<reference> 00b0ff63-71d2-45f3-b4a8-fd12d67cae37
+    3eca13e5-618a-4fa2-bd5c-bd2a342d7f1d: !<reference> d3bfc8ad-09a7-4a63-9415-a9d5e1dc5232
+    13218527-7490-4574-9eb7-85e94767e8f3: !<reference> 2ea1b3b1-55bc-4823-aa7d-2e01998ae66e
+    267d3e18-70ce-43c9-877e-a240b970f603: !<reference> b4262649-4ce2-415e-a3f4-98a457a6833e
+    4e2bba6e-73b9-4e6d-a4ea-8556642f9135: !<reference> d59a9504-1ab6-402e-8df7-733fc4fad228
+    1e86d0e1-bce4-4d96-8ab3-c98a669a1c21: !<reference> 61b5fa5d-b70d-4ab4-a19b-e0fb6ea07350
+    6af7e780-73e9-4c4c-8553-aef2028199ee: !<reference> 996ab441-543b-4b6b-baf9-643ad0f6d7ba
+    6440e53f-c316-40a4-a7a5-cf4b6a964acb: !<reference> f35d1141-b814-4535-8128-cde3b9092dc9
+    20640826-2bc0-480e-95ac-c46f3e8691b7: !<reference> 2b3cbf64-c23d-45bd-936b-44d2197218a5
+    01550756-9c4e-46b7-870c-abe9f0e24c59: !<reference> 7e75924e-e315-403c-9f78-f17d239000e4
+    8767e0e6-85ad-48b2-bf5b-08d839b95903: !<reference> e8bcabb4-0171-4e0d-b0bd-3b13a478a12f
+    789e01f1-340f-4e53-9be5-903b6c9e7018: !<reference> 00b11bef-7203-4d35-a23b-8493700622bd
+    8420d2e0-dc4d-4d61-ac3e-5b1f5db6ad50: !<reference> a706d0af-5873-49fe-be4f-68010abab2e2
+    b7a0a7b4-8829-4e75-888a-0a0250fff4b8: !<reference> 4a11c599-1c52-4d37-b0bf-0bb5e85dd9eb
+    2edacf01-0b88-4b0f-b196-c207026c641c: !<reference> 767c0395-8ec7-47be-8eb4-f63505e46873
+    66bcf3a9-d32e-4550-b7da-815b25059b49: !<reference> 8299dbaa-dd13-42f6-8c89-c6f835e29027
+    d6de7766-6c9d-4dc3-a7e6-750ac4a7b8d5: !<reference> 8eec399d-5100-4d14-a4a9-c65fd986c9f3
+    ae4de1ae-9606-415c-8d20-c7b655b6fe84: !<reference> dc83eda2-2f05-42e1-8f77-a6630893a5c5
+    268e1b1e-fca3-4e6d-9382-58c5d6e109a7: !<reference> 128d092b-43b6-4de3-8520-e40e53a0a6af
+    fe50c8b8-e809-4fc0-8a4b-e315794f0ae4: !<reference> d56ff2c2-07d1-4a91-a175-d55249841001
+    1fbfd3e3-2198-4418-bf2d-99b7835aeabe: !<reference> 3438bd82-202b-457f-a2bd-8e5928cb9dac
+    83c08808-0d31-4cf7-8540-f67f30714e7a: !<reference> f4e14e48-18b1-4e00-8536-f83147f4b495
+    6244c6f3-4f69-4803-9484-2e0aafd77a4c: !<reference> 6315cb3a-ea28-45e3-8515-468ca3e13eb6
+    c82ea5ac-b57e-4c4c-8a0f-4f1e19617ff7: !<reference> 7694dad3-9fb0-4d3c-84dd-f299bda58491
+    fb4089ab-6492-40d2-814b-cb7281fa67ab: !<reference> 3b057872-e035-407a-bd2c-4b75913d8473
+    5064e541-3403-4d9d-8504-f9bf242149ed: !<reference> 3df6b72d-509b-44c2-bcb7-099d4bf3bf43
+    1b4dbdb8-44cc-480c-b7af-cea310a1ff18: !<reference> ce32afae-bb3e-4ee0-845a-8864cd360f73
+    6bf92e0b-e691-4797-94eb-edc30f7042a2: !<reference> be39c9ce-28af-4b3c-9efc-d054b90cac30
+    6ebd7b2d-fe58-4cf9-ae7b-ec23a3564043: !<reference> 9532d66e-38eb-4f2e-b92e-d04f0bccb639
+    723ad2e7-4665-4357-b042-632a0efdc972: !<reference> 81b93d6e-65cd-43ad-ac49-f09c0d18a1d1
+    d66a9963-3441-4b3c-a8f3-9a5387caaa09: !<reference> d196b5ee-6cdb-4ceb-9fd1-ea34f288904d
+    80ff25ab-1b26-48f3-9c49-f96873eb4a0a: !<reference> ae0c8bcc-afc7-4ff5-9125-602ff2cea177
+    a154f02c-c13f-4f00-93a3-eb8e92da642c: !<reference> 775ee71b-0f0a-46ab-8ed2-a9c9464b7243
+    5499beb2-4d52-49a3-96b5-f7fa18019bc9: !<reference> 387bb086-b97b-4bf8-a99b-3895222aa536
+    cb9109f5-e50d-4a81-9c1c-462c2818028a: !<reference> ce9a4849-3c02-4bd5-adfc-be5736c41aa4
+    6e30cea4-9b64-4d0f-b70b-59cf939dfbc2: !<reference> 7575efb3-f550-4701-a3a4-5f91b855e239
+    0d36b50c-3e9b-4d51-8917-4dfe5779684d: !<reference> dcf61843-4fa7-4147-8a4a-cf52f0202895
+    0d136efb-3474-4ee6-bdb3-5542929fea5f: !<reference> 7775300a-8850-4d27-82a7-1e532928a110
+    6acccfb2-e41d-4482-8091-db1b6af30bdc: !<reference> 0b375306-e98c-4758-90e0-14810c199d94
+    f31253f2-2f96-4fd3-81cc-11a70e8f1f93: !<reference> a949c2e8-87b7-4e42-8620-4b55eca0fab4
+    45606685-d68f-4eba-aef8-534a95f00c48: !<reference> 47015e92-fb29-464e-88d4-5d439a800395
+    5150bc1c-8c9a-41ee-8dce-e871f9962461: !<reference> c6160137-5540-4cd8-896c-eab1a686a39f
+    658ab408-b4f5-4569-a4e5-bfe19ab71701: !<reference> 82bb8527-3d3b-45d8-8a24-6be27581b629
+    b931633f-0d2e-4bdd-8913-93cb745cafc4: !<reference> e1290460-8047-4d1b-8f8f-a37aa9b54180
+    94503348-66c6-4e73-a19a-c343ffdf5a15: !<reference> 64478dae-fe76-4e7b-a57f-810ee4db57be
+    338ecf6e-55a2-46ca-8c2b-5e8006e5ce83: !<reference> ff197f10-f392-4118-893d-cf63615fb975
+    d6698910-69fd-44b6-ac6f-3b91dfba81b5: !<reference> af4df312-ab4c-4496-8d84-d8d62e8a1835
+    404a8673-8bb4-4fca-9c7e-e977589903c4: !<reference> fe84b3be-3f8f-42f4-bd2f-b56b5d61235f
+    bf8c5061-3fd2-479c-987b-c135c2ba29bc: !<reference> f3a91d37-8708-48b8-a769-01d459e21892
+    3cbbe5db-0353-422b-8f2f-3b7c2f89fa71: !<reference> f5048bdf-1e52-49f1-9323-78a920177185
+    b4864e07-ae44-4189-a305-c297aebc434f: !<reference> 9966530d-bc8b-4db2-a499-63302aea8fb0
+  ImporterName: NativePackageImporter
+  PrimaryAsset: !<reference> d196b5ee-6cdb-4ceb-9fd1-ea34f288904d
+  PackageType: PackedNativePackageRoot
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

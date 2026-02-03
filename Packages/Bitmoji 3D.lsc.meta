@@ -1,0 +1,26 @@
+- !<AssetImportMetadata/a451522c-2745-4cf0-a336-6dc8c65dc291>
+  ImportedAssetIds:
+    b1388906-8649-416b-aeeb-2a33f5cc3687: !<reference> 462de23e-179f-430f-9d5e-29366a31dcc8
+    b3db8aea-f201-44c4-ab3c-b03f7e6cc5c2: !<reference> f119cd2e-b7d2-4fd1-bc58-b2968b4ebf40
+    7a3c78c1-4ff4-41a1-9f38-a2b9e6360f03: !<reference> 10b49579-9338-47cf-8eda-61238828ddd9
+    bfb163f0-9ab8-4844-90c2-1ca52667e59f: !<reference> eb8b4d5c-3b75-41fc-b004-5f5656d82e20
+    1155a393-d9d4-4690-9230-4872bd97c62d: !<reference> 49b34da5-e1ac-4ace-befc-170e52cfbe22
+    7432801c-3322-452f-8434-ee19587bf474: !<reference> 13ae9740-735f-4d66-a68c-87094e3bff4a
+    fa18c216-d740-4ddd-acb4-8cfe095af07c: !<reference> 094391a2-2d24-4fa8-bae0-b02ab66cc963
+    872f0f4a-4987-49dc-9107-bbdd51d69cf1: !<reference> 71dfc21c-9ecc-4709-8a79-7ff6855b9d17
+    0955e849-2b7a-4566-b603-a3be2853e3a2: !<reference> 1a050997-959d-4356-ad02-188e115cf809
+    eaed9465-3a01-4092-8f24-103a40681305: !<reference> 9fcb5aa6-8a39-4f18-bbcc-cfd5d827c3d0
+    40b3147b-e211-4919-9ba0-bedd05c60132: !<reference> 2af01f88-c132-4ad5-908e-858f60822a22
+  ImporterName: NativePackageImporter
+  PrimaryAsset: !<reference> 10b49579-9338-47cf-8eda-61238828ddd9
+  PackageType: PackedNativePackageRoot
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

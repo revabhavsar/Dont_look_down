@@ -1,0 +1,678 @@
+- !<ObjectPrefab/4db3e6ee-a846-4ff4-a7d1-682d0aa52464>
+  PackagePath: ""
+  objects:
+    - !<own> d5591e49-7ee1-4275-a470-2c16bf7ee5c3
+  LazyLoading: false
+  RetainAssets: true
+- !<RenderMeshVisual/0175e4ab-c55e-4bec-833b-4215a51fa618>
+  PrefabRemaps:
+    []
+  Name: RUDEA PEQUE��A001_16 - Default_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> db16cf26-6984-4ba8-8814-4a00d91d06a1
+  Mesh: !<reference> 2065fdd0-ad5a-4085-8125-47ca596ed88e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ColliderComponent/052781ca-e8f8-43da-9489-47ea2ca2b41f>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Mesh>
+    Mesh: !<reference> 15fd5017-53fb-40d9-8dcf-f751eaeb65ff
+    Convex: true
+    Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<SceneObject/07aa9bac-f04d-444e-a8cb-8faabda185d5>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA016_08 - Default_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 280.217041, y: 170.098450, z: 96.548218}
+    Rotation: {x: 0.000027, y: -0.000000, z: 0.000000}
+    Scale: {x: 0.596996, y: 0.596996, z: 0.318045}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b0c9e912-bc97-44de-be7f-7987075a785e
+    - !<own> dff57549-f8e2-4132-b9b8-673fc3faf2e5
+- !<SceneObject/153f6e7a-8e35-49d7-b74c-a94d3cee540d>
+  PrefabRemaps:
+    []
+  Name: Rotating Poles 1
+  Enabled: false
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -597.018066, y: -7.690430, z: -89.066895}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.363300, y: 1.363300, z: 1.363300}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3f01c67e-0caa-487c-86e7-22d11b31b1e6
+    - !<own> 71b2bea2-92c7-4e70-ab6b-1a2056e262aa
+- !<SceneObject/2be41ba7-ed1d-4fc6-94db-b266541ea2e4>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA017_08 - Default_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 299.996338, y: -10.733246, z: 141.913818}
+    Rotation: {x: 105.000053, y: -0.000000, z: 0.000000}
+    Scale: {x: 0.596996, y: 0.596995, z: 0.318045}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f49ff54b-3848-4549-87e2-f24149ac154f
+    - !<own> 55656f01-1976-4290-829d-202785cb267e
+- !<ScriptComponent/3f01c67e-0caa-487c-86e7-22d11b31b1e6>
+  PrefabRemaps:
+    []
+  Name: TweenTransform
+  Enabled: false
+  ScriptAsset: !<reference> c0359509-9eb1-4630-b6c4-e6f477d226ba
+  ScriptInputsDefault:
+    tweenName: true
+    playAutomatically: true
+    startInput: true
+    endInput: true
+    from: true
+    additive: true
+    delay: true
+    isLocal: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      sceneObjectReference: !<reference.SceneObject> 153f6e7a-8e35-49d7-b74c-a94d3cee540d
+      tweenName: ""
+      playAutomatically: true
+      loopType: 1
+      type: 2
+      movementType: 3
+      startInput: !<Vec3> {x: 0.000000, y: 0.000000, z: 0.000000}
+      endInput: !<Vec3> {x: 0.000000, y: 0.000000, z: 0.000000}
+      from: !<Vec3> {x: 0.000000, y: 0.000000, z: 0.000000}
+      to: !<Vec3> {x: 0.000000, y: 0.000000, z: 359.200012}
+      offset: !<Vec3> {x: 0.000000, y: 360.000000, z: 0.000000}
+      additive: false
+      time: !<float> 2.000000
+      delay: !<float> 0.000000
+      isLocal: true
+      easingFunction: Linear
+      easingType: InOut
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/40a96a4a-4106-46ba-b776-d45365311131>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA019_08 - Default_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 299.996338, y: -50.914398, z: -1.066528}
+    Rotation: {x: -174.999954, y: -0.000000, z: 0.000000}
+    Scale: {x: 0.596996, y: 0.596997, z: 0.318046}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7905e7cb-bc56-47ad-ae66-8277ab24d494
+    - !<own> f454eef7-20b3-48cd-b7c5-3cc1a583d57a
+- !<ColliderComponent/40e9723c-78fc-477f-aa11-181f5474060a>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Mesh>
+    Mesh: !<reference> 78e3f806-9463-4e56-8597-e64f013f81b6
+    Convex: true
+    Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<RenderMeshVisual/4b3a052c-9322-45c4-bb60-10e448c80bc7>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA018_08 - Default_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1f912e62-5b01-47e4-9da3-f411001253f2
+  Mesh: !<reference> 3c0d4b68-314d-4852-9be7-bee89b55fd3a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/509247a5-f03d-401c-b196-d0bb3b11ccf5>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA014_08 - Default_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 280.217041, y: 119.848694, z: -44.069336}
+    Rotation: {x: -79.999977, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.596996, y: 0.596997, z: 0.318045}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c52dfcaf-97ac-4b03-8795-8a7419bfe089
+    - !<own> 40e9723c-78fc-477f-aa11-181f5474060a
+- !<ColliderComponent/55656f01-1976-4290-829d-202785cb267e>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Mesh>
+    Mesh: !<reference> 89ed2b68-e600-44e7-bee0-2c11d0532a94
+    Convex: true
+    Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<ColliderComponent/69108c88-7173-486a-a7b1-236df7b0a0c1>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Mesh>
+    Mesh: !<reference> 3c0d4b68-314d-4852-9be7-bee89b55fd3a
+    Convex: true
+    Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<ScriptComponent/71b2bea2-92c7-4e70-ab6b-1a2056e262aa>
+  PrefabRemaps:
+    []
+  Name: SimpleRotation
+  Enabled: true
+  ScriptAsset: !<reference> 3b80b884-795a-44ad-8288-414a75748725
+  ScriptInputsDefault:
+    speed: true
+    axis: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      speed: !<float> 1.000000
+      axis: !<string> y
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/7905e7cb-bc56-47ad-ae66-8277ab24d494>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA019_08 - Default_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1f912e62-5b01-47e4-9da3-f411001253f2
+  Mesh: !<reference> 9669c8dc-12c9-4f8e-8dfa-cbf620ac0f92
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9df1f4fd-d771-4a0b-912a-95f7afc27e45>
+  PrefabRemaps:
+    []
+  Name: RUDEA PEQUE��A001_16 - Default_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -316.588623, y: 35.007217, z: -417.533447}
+    Rotation: {x: -89.999985, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.764666, y: 1.450545, z: 1.435026}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0175e4ab-c55e-4bec-833b-4215a51fa618
+    - !<own> d4588f42-31bf-4356-bc7a-f44c5c99edc9
+- !<RenderMeshVisual/acfdd709-29df-47b5-99fd-21ea28b90996>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA013_08 - Default_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1f912e62-5b01-47e4-9da3-f411001253f2
+  Mesh: !<reference> 15fd5017-53fb-40d9-8dcf-f751eaeb65ff
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/b0c9e912-bc97-44de-be7f-7987075a785e>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA016_08 - Default_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1f912e62-5b01-47e4-9da3-f411001253f2
+  Mesh: !<reference> 9649cb6b-0400-442e-8d76-5d5a64b5edcf
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/c52dfcaf-97ac-4b03-8795-8a7419bfe089>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA014_08 - Default_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1f912e62-5b01-47e4-9da3-f411001253f2
+  Mesh: !<reference> 78e3f806-9463-4e56-8597-e64f013f81b6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ColliderComponent/cc7e801e-0b61-4b3d-9171-11b65aad6d13>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Mesh>
+    Mesh: !<reference> 09763b2f-3cdc-4ff2-abe3-a192eeb69d87
+    Convex: true
+    Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<SceneObject/ce404b2b-9acd-4a27-b738-74d6619ce72c>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA013_08 - Default_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 299.993896, y: 119.848709, z: -44.069336}
+    Rotation: {x: -79.999977, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.596996, y: 0.596997, z: 0.318045}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> acfdd709-29df-47b5-99fd-21ea28b90996
+    - !<own> 052781ca-e8f8-43da-9489-47ea2ca2b41f
+- !<ColliderComponent/d4588f42-31bf-4356-bc7a-f44c5c99edc9>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Mesh>
+    Mesh: !<reference> 2065fdd0-ad5a-4085-8125-47ca596ed88e
+    Convex: true
+    Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<SceneObject/d506af96-1392-4efd-a69c-67c0bf7f083e>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA020_08 - Default_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 280.217041, y: -50.914398, z: -1.066528}
+    Rotation: {x: -174.999954, y: -0.000000, z: 0.000000}
+    Scale: {x: 0.596996, y: 0.596997, z: 0.318046}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d7b967b6-74ce-4070-a353-3b40b6c304a8
+    - !<own> da60776f-173d-418d-bd21-95439080f7b9
+- !<SceneObject/d5591e49-7ee1-4275-a470-2c16bf7ee5c3>
+  PrefabRemaps:
+    - 0175e4ab-c55e-4bec-833b-4215a51fa618: 0613810b-0b11-4ec6-a7c2-5c5a403afa3f
+    - 052781ca-e8f8-43da-9489-47ea2ca2b41f: 1863a117-57c8-435b-85eb-2d41450d524d
+    - 07aa9bac-f04d-444e-a8cb-8faabda185d5: 06c47e85-4f23-4007-a517-489b8a206fa1
+    - 153f6e7a-8e35-49d7-b74c-a94d3cee540d: 74cda293-a33e-4129-a252-ae999210399f
+    - 2be41ba7-ed1d-4fc6-94db-b266541ea2e4: e823ea6e-15bc-4660-a644-ba54dab4d5d7
+    - 3f01c67e-0caa-487c-86e7-22d11b31b1e6: 2c07f6be-85ac-46db-93da-692fc84dfdfb
+    - 40a96a4a-4106-46ba-b776-d45365311131: 9fa7b932-2df2-458c-a15a-b79ed2bb39da
+    - 40e9723c-78fc-477f-aa11-181f5474060a: e09170d3-ada7-4069-8e94-aeb7710b6d5a
+    - 4b3a052c-9322-45c4-bb60-10e448c80bc7: fe5f85ec-3c3b-4a7f-9b57-53ccf441afce
+    - 509247a5-f03d-401c-b196-d0bb3b11ccf5: bbe23ed6-6c67-458d-ab61-537aa75d686e
+    - 55656f01-1976-4290-829d-202785cb267e: 9c1c2d63-5112-41e0-a7d8-96f9839d2019
+    - 69108c88-7173-486a-a7b1-236df7b0a0c1: da238c5d-2c72-4a55-a1d8-07745b264556
+    - 71b2bea2-92c7-4e70-ab6b-1a2056e262aa: 376b7463-e18c-4963-a45a-266ffb6e2dbf
+    - 7905e7cb-bc56-47ad-ae66-8277ab24d494: 5defe218-5da2-4aef-8806-656560e546bf
+    - 9df1f4fd-d771-4a0b-912a-95f7afc27e45: b0e9f605-ff04-4192-8dab-0f444ba8286a
+    - acfdd709-29df-47b5-99fd-21ea28b90996: 75c9b554-300f-4ca5-9c69-8fd95a49138a
+    - b0c9e912-bc97-44de-be7f-7987075a785e: 76b536e9-dc3c-47cc-8b22-ef5253e18e1d
+    - c52dfcaf-97ac-4b03-8795-8a7419bfe089: e3fc48b2-002e-406c-a610-9f4dbe5c00ee
+    - cc7e801e-0b61-4b3d-9171-11b65aad6d13: bc8b6f1b-5995-4941-83db-398f4fc2c89b
+    - ce404b2b-9acd-4a27-b738-74d6619ce72c: 0a5492f8-b8a0-4948-b30a-302e02d9aba0
+    - d4588f42-31bf-4356-bc7a-f44c5c99edc9: 94704ed6-857e-4044-8819-6c069ffc4892
+    - d506af96-1392-4efd-a69c-67c0bf7f083e: 0a331ea8-3198-4d7f-81a6-743c9e03c99e
+    - d5591e49-7ee1-4275-a470-2c16bf7ee5c3: d5591e49-7ee1-4275-5b8f-d3e940811a3c
+    - d7b967b6-74ce-4070-a353-3b40b6c304a8: e61fc2bb-3e3c-4eb4-9426-aa82b031bfbf
+    - da60776f-173d-418d-bd21-95439080f7b9: d055d191-6a49-42f3-a9b8-c360d1994945
+    - ded16a7c-5673-43c1-96ca-26a3080f04f8: df79b5eb-ace6-416a-b4a3-25590a02d19a
+    - dff57549-f8e2-4132-b9b8-673fc3faf2e5: 2c69ad84-31dc-4c3c-9833-e2ea99ce7779
+    - e60e9fa1-3341-4fc4-9208-29f11a9c50d5: e1bd87ec-6a4b-4349-a17d-20ea497cde36
+    - eaea4f95-a4ea-4505-84ad-a47c318df818: a7728966-bc8d-4da9-a052-4db536730f84
+    - ee6c424f-3811-4a08-a2ab-c05985844a7d: b5626fc2-5047-4903-a05b-534d4dad2594
+    - f454eef7-20b3-48cd-b7c5-3cc1a583d57a: 2ee457f5-9393-4457-9720-baf7874b3da2
+    - f49ff54b-3848-4549-87e2-f24149ac154f: dad2e71a-6a7f-408e-a9dc-c306a3cdb61a
+    - f8bb62f2-77ce-4a19-8b38-5004faa391bd: 72700d61-9f0f-4cc2-af7f-5248a813b137
+    - fd57d0d0-c4f7-41c0-91fa-e9ecdaaf7fca: c2c502af-70cb-4ef7-9803-6fd38f7dfa00
+  Name: Platform
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f8bb62f2-77ce-4a19-8b38-5004faa391bd
+    - !<own> 153f6e7a-8e35-49d7-b74c-a94d3cee540d
+  Components:
+    []
+- !<RenderMeshVisual/d7b967b6-74ce-4070-a353-3b40b6c304a8>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA020_08 - Default_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1f912e62-5b01-47e4-9da3-f411001253f2
+  Mesh: !<reference> 8fb0fb36-f939-4358-8c36-58bcb733f149
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ColliderComponent/da60776f-173d-418d-bd21-95439080f7b9>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Mesh>
+    Mesh: !<reference> 8fb0fb36-f939-4358-8c36-58bcb733f149
+    Convex: true
+    Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<RenderMeshVisual/ded16a7c-5673-43c1-96ca-26a3080f04f8>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA015_08 - Default_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1f912e62-5b01-47e4-9da3-f411001253f2
+  Mesh: !<reference> 09763b2f-3cdc-4ff2-abe3-a192eeb69d87
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ColliderComponent/dff57549-f8e2-4132-b9b8-673fc3faf2e5>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Mesh>
+    Mesh: !<reference> 9649cb6b-0400-442e-8d76-5d5a64b5edcf
+    Convex: true
+    Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<SceneObject/e60e9fa1-3341-4fc4-9208-29f11a9c50d5>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA015_08 - Default_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 299.996338, y: 170.098450, z: 96.548218}
+    Rotation: {x: 0.000027, y: -0.000000, z: 0.000000}
+    Scale: {x: 0.596996, y: 0.596996, z: 0.318045}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ded16a7c-5673-43c1-96ca-26a3080f04f8
+    - !<own> cc7e801e-0b61-4b3d-9171-11b65aad6d13
+- !<SceneObject/eaea4f95-a4ea-4505-84ad-a47c318df818>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA018_08 - Default_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 280.217041, y: -10.733246, z: 141.913818}
+    Rotation: {x: 105.000053, y: -0.000000, z: 0.000000}
+    Scale: {x: 0.596996, y: 0.596995, z: 0.318045}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4b3a052c-9322-45c4-bb60-10e448c80bc7
+    - !<own> 69108c88-7173-486a-a7b1-236df7b0a0c1
+- !<SceneObject/ee6c424f-3811-4a08-a2ab-c05985844a7d>
+  PrefabRemaps:
+    []
+  Name: wheel_contatiner
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -26.093994, y: -63.165955, z: -51.233032}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9df1f4fd-d771-4a0b-912a-95f7afc27e45
+    - !<own> 509247a5-f03d-401c-b196-d0bb3b11ccf5
+    - !<own> e60e9fa1-3341-4fc4-9208-29f11a9c50d5
+    - !<own> 07aa9bac-f04d-444e-a8cb-8faabda185d5
+    - !<own> d506af96-1392-4efd-a69c-67c0bf7f083e
+    - !<own> 2be41ba7-ed1d-4fc6-94db-b266541ea2e4
+    - !<own> eaea4f95-a4ea-4505-84ad-a47c318df818
+    - !<own> 40a96a4a-4106-46ba-b776-d45365311131
+    - !<own> ce404b2b-9acd-4a27-b738-74d6619ce72c
+  Components:
+    []
+- !<ColliderComponent/f454eef7-20b3-48cd-b7c5-3cc1a583d57a>
+  PrefabRemaps:
+    []
+  Name: Physics Collider
+  Enabled: true
+  Shape: !<Mesh>
+    Mesh: !<reference> 9669c8dc-12c9-4f8e-8dfa-cbf620ac0f92
+    Convex: true
+    Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  Matter: !<reference> 00000000-0000-0000-0000-000000000000
+  Filter: !<reference> 00000000-0000-0000-0000-000000000000
+  OverlapFilter: !<reference> 00000000-0000-0000-0000-000000000000
+  WorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableSmoothing: false
+  PositionTension: 30.000000
+  RotationTension: 30.000000
+  ForceCompound: false
+  Intangible: false
+  ShowCollider: false
+- !<RenderMeshVisual/f49ff54b-3848-4549-87e2-f24149ac154f>
+  PrefabRemaps:
+    []
+  Name: PUNTA AFILADA017_08 - Default_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1f912e62-5b01-47e4-9da3-f411001253f2
+  Mesh: !<reference> 89ed2b68-e600-44e7-bee0-2c11d0532a94
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f8bb62f2-77ce-4a19-8b38-5004faa391bd>
+  PrefabRemaps:
+    []
+  Name: wheel_pivot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1648.439575, y: -291.818237, z: 769.921021}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.333333, y: 1.333333, z: 1.333333}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ee6c424f-3811-4a08-a2ab-c05985844a7d
+  Components:
+    - !<own> fd57d0d0-c4f7-41c0-91fa-e9ecdaaf7fca
+- !<ScriptComponent/fd57d0d0-c4f7-41c0-91fa-e9ecdaaf7fca>
+  PrefabRemaps:
+    []
+  Name: SimpleRotation
+  Enabled: true
+  ScriptAsset: !<reference> 3b80b884-795a-44ad-8288-414a75748725
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      speed: 1.500000
+      axis: x
+  ScriptTypes:
+    "":
+      {}
